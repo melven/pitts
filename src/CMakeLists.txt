@@ -6,6 +6,9 @@
 
 add_library(pitts INTERFACE)
 target_sources(pitts INTERFACE
+  FILE_SET HEADERS
+  BASE_DIRS ${CMAKE_CURRENT_SOURCE_DIR}
+  FILES
   pitts_chunk.hpp
   pitts_chunk_ops.hpp
   pitts_chunk_ops_plain.hpp
@@ -167,7 +170,7 @@ if(NOT PITTS_DEVELOP_BUILD)
   add_compile_definitions(PITTS_GIT_VERSION=\"${PITTS_GIT_VERSION}\")
 endif()
 
-install(TARGETS pitts PUBLIC_HEADER DESTINATION include)
+install(TARGETS pitts FILE_SET HEADERS DESTINATION include)
 
 # speed up compile times through external template
 if(PITTS_DEVELOP_BUILD)

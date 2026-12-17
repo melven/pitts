@@ -39,7 +39,7 @@ git clone https://github.com/melven/pitts.git
 ```
 
 ### Dependencies
-* [CMake](https://cmake.org) >= 3.18 (tested with 3.23, 3.26 and 3.28)
+* [CMake](https://cmake.org) >= 3.23 (tested with 3.23, 3.26 and 3.28)
 * [GCC](https://gcc.gnu.org) >= 11.1 (or a C++20 compliant compiler, tested with GCC 12 and 13 and with [LLVM](https://llvm.org) 16)
   * [OpenMP](https://www.openmp.org) (usually included in the compiler)
 * [MPI](https://www.mpi-forum.org) (tested with [OpenMPI](https://open-mpi.org) 4.1 and [MPICH](https://www.mpich.org) 4.1)
